@@ -1,0 +1,66 @@
+{
+  "bucket": "animals",
+  "topic": "hummingbirds",
+  "title": "Hummingbirds Can Fly Backward Without Turning Around",
+  "title_hook": "Hummingbirds Reverse in Midair",
+  "description": "Hummingbirds can hover, slide sideways, and fly backward without turning around. Their wings create lift on both strokes. Sources: Smithsonian National Zoo \u2014 https://nationalzoo.si.edu/migratory-birds/hummingbirds; Smithsonian Gardens \u2014 https://gardens.si.edu/exhibitions/traveling/habitat/hovering/",
+  "hashtags": [
+    "#Hummingbirds",
+    "#Wildlife",
+    "#Nature",
+    "#Birds",
+    "#Science",
+    "#AnimalFacts",
+    "#Shorts"
+  ],
+  "narration": "Check this out! Hummingbirds can fly backward without turning around. Their wings sweep in a figure eight, creating lift on both strokes. That lets them hover, slide sideways, and zip backward in a blink. Some hummingbirds beat their wings up to seventy times a second. Tiny bird. Wild control!",
+  "facts": [
+    "Hummingbirds can fly backward without turning around.",
+    "Their wings sweep in a figure eight and create lift on both strokes.",
+    "Some hummingbirds beat their wings up to seventy times a second."
+  ],
+  "subtitle_text": "Check this out! Hummingbirds can fly backward without turning around. Their wings sweep in a figure eight, creating lift on both strokes. That lets them hover, slide sideways, and zip backward in a blink. Some hummingbirds beat their wings up to seventy times a second. Tiny bird. Wild control!",
+  "beats": [
+    {
+      "beat_type": "hook",
+      "narration": "Check this out! Hummingbirds can fly backward without turning around.",
+      "on_screen_text": "FLY BACKWARD",
+      "visual_query": "hummingbird flying backward near flower close-up",
+      "energy": "high",
+      "transition": "punch",
+      "sfx": "impact",
+      "duration_weight": 1.0
+    },
+    {
+      "beat_type": "evidence",
+      "narration": "Their wings sweep in a figure eight, creating lift on both strokes.",
+      "on_screen_text": "LIFT BOTH WAYS",
+      "visual_query": "hummingbird wings beating while hovering close-up",
+      "energy": "high",
+      "transition": "cut",
+      "sfx": "whoosh",
+      "duration_weight": 1.0
+    },
+    {
+      "beat_type": "escalation",
+      "narration": "That lets them hover, slide sideways, and zip backward in a blink.",
+      "on_screen_text": "HOVER. SLIDE. REVERSE.",
+      "visual_query": "hummingbird hovering and backing away from flower",
+      "energy": "high",
+      "transition": "punch",
+      "sfx": "tick",
+      "duration_weight": 1.0
+    },
+    {
+      "beat_type": "payoff",
+      "narration": "Some hummingbirds beat their wings up to seventy times a second. Tiny bird. Wild control!",
+      "on_screen_text": "70 WINGBEATS / SEC",
+      "visual_query": "hummingbird flying quickly across flowers slow motion",
+      "energy": "high",
+      "transition": "hold",
+      "sfx": "silence",
+      "duration_weight": 1.0
+    }
+  ],
+  "beat_plan_source": "generated"
+}
